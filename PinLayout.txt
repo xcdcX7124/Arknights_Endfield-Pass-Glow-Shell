@@ -1,0 +1,8 @@
+PWM输出   B5
+蓝牙模块开关  B9  （开关连接3V3）
+蓝牙模块 TX  B6
+蓝牙模块 RX B7
+蓝牙模块 RST B8
+MPU6050  SCL  B10
+SDA B11
+INT A9

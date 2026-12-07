@@ -1,0 +1,40 @@
+# ---- Keil MDK 构建产物 ----
+Objects/
+Listings/
+DebugConfig/
+tmp/
+*.uvguix.*
+*.build_log.htm
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+*.iex
+*.i
+*.bak
+*.Bak
+*.__i
+*.lnk
+*.sbr
+*.tra
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 临时文件 ----
+*.log
+*.tmp
+~$*
